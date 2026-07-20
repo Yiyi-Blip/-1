@@ -259,11 +259,11 @@ export default function Home() {
               <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4 md:mb-6">
                 装配未来·筑造美好生活
                 <span className="block mt-1 md:mt-2 text-lg sm:text-xl md:text-3xl lg:text-4xl font-semibold text-[#6AA84F]">
-                  四川乐巢 | 专注文旅/农旅场景，提供从创意到落地的盈利型房屋解决方案
+                  四川乐巢 |提供全球智能装配式建筑全产业链解决方案的服务商
                 </span>
               </h1>
               <p className="text-sm sm:text-base md:text-xl text-gray-200 mb-6 md:mb-8 leading-relaxed">
-                传承29年行业深耕经验，提供从策划、设计、生产到建设运营的一站式解决方案。专注装配式房屋、太空舱民宿、农旅项目开发，打造文旅景区住宿配套新标杆。
+                公司是集方案设计、工艺定制、产品生产制造、建设运营为一体的智能建筑科技企业。我们以新质生产力驱动产业升级，通过绿色化、智能化的全链条解决方案，为城市更新、乡村振兴、特色街区、景区升级改造及品质旅居打造等领域注入创新动能，赋能美好未来。
               </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <Link to="/solutions" className="btn-primary text-sm sm:text-base px-4 sm:px-8 py-3 sm:py-4 justify-center">
@@ -282,6 +282,7 @@ export default function Home() {
             <div className="grid grid-cols-3 md:grid-cols-5 gap-2 sm:gap-4">
               {[
                 { value: 29, label: "行业深耕" },
+                { value: 500, label: "国内外案例" },
                 { value: 20, label: "合作设计单位" },
                 { value: 1000, label: "产业链材料合作伙伴" },
                 { value: 100, label: "战略施工单位" },

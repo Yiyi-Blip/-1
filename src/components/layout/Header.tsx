@@ -46,7 +46,7 @@ export default function Header() {
               className="text-xl md:text-2xl font-bold tracking-tight"
               style={{ color: "#1A3C5E" }}
             >
-              四川乐巢
+              乐巢建筑科技
             </span>
           </Link>
 
